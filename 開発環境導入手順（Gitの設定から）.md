@@ -27,7 +27,7 @@ mkdir ~/docker
 cd ~/docker
 ```
 
-今回Dockerコンテナ内からGitHubにアクセスしたい。前準備として作業ファイルにSSH鍵をコピーしておく。
+今回Dockerコンテナ内からGitHubにアクセスしたい。前準備として作業用ディレクトリにSSH鍵をコピーしておく。
 ```bash
 cp ~/.ssh/id_rsa ./
 cp ~/.ssh/id_rsa.pub ./
