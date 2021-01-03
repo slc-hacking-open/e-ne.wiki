@@ -27,5 +27,4 @@ conn = pymysql.connect(RDS_HOST, user=RDS_USERNAME, passwd=RDS_PASSWORD, db=RDS_
 ```
 
 ### RDSProxy → RDS
-Secrets Manager というAWSのサービスを利用して接続
-AWS Secrets Manager
+データベースの認証情報をAWS Secrets Manager にシークレットとして保存し、RDS Proxyがこのシークレットを読み取れるようにするIAMポリシーを作成する。
