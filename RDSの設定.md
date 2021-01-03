@@ -15,7 +15,7 @@ lambdaとRDSのコネクションプールの役目をRDS Proxyが担うこと�
 [チュートリアル: Amazon VPC で Amazon RDS にアクセスできるように Lambda 関数を設定する](https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/services-rds-tutorial.html)  
 [Lambda 関数のデータベースアクセスの設定](https://docs.aws.amazon.com/ja_jp/lambda/latest/dg/configuration-database.html)  
 
-### lambda
+### lambda　→　RDSProxy
 ```
 #rds settings （環境変数を読みこむ）
 RDS_HOST = os.environ.get('RDS_HOST') 　# RDSProxyのエンドポイント
@@ -25,3 +25,7 @@ RDS_DBNAME = os.environ.get('RDS_DBNAME')
 
 conn = pymysql.connect(RDS_HOST, user=RDS_USERNAME, passwd=RDS_PASSWORD, db=RDS_DBNAME, connect_timeout=5)
 ```
+
+### RDSProxy → RDS
+Secrets Manager というAWSのサービスを利用して接続
+AWS Secrets Manager
