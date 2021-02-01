@@ -27,3 +27,9 @@ conn = pymysql.connect(RDS_HOST, user=RDS_USERNAME, passwd=RDS_PASSWORD, db=RDS_
 
 ### RDSProxy → RDS
 データベースの認証情報をAWS Secrets Manager にシークレットとして保存し、RDS Proxyがこのシークレットを読み取れるようにするIAMポリシーを作成する。
+
+# RDSの停止について
+自動停止、自動起動の設定方法
+[RDSを自動停止・自動起動する](https://qiita.com/bambis13s/items/a4480a5e0007b01dd95a)  
+
+※インスタンスを停止できる最大期間は7日間で、以降は自動的に起動される仕様になっている
