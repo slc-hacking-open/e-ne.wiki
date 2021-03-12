@@ -3,6 +3,9 @@
 
 HOST: https://aijqfr1cte.execute-api.ap-northeast-1.amazonaws.com/Prod/
 
+Lambda: cloud9-enedbfuncRds-enedbfuncRds-Z5M56XSUPOS0
+APIGateway: eneUsers
+
 + Parameters
     + id: `111111` (string) - ユーザーID　　※省略時は全ユーザー情報を取得
 
@@ -30,6 +33,9 @@ HOST: https://aijqfr1cte.execute-api.ap-northeast-1.amazonaws.com/Prod/
 eねカード情報を扱う API です。
 
 HOST: https://hisnuo5r51.execute-api.ap-northeast-1.amazonaws.com/Prod/
+
+Lambda:　cloud9-enedbfuncRdsTimeline-enedbfuncRdsTimeline-1V8O6ENNRQJ5Q
+APIGateway: eneCards
 
 + Parameters
     + userid: `111111` (string) - ユーザーID
