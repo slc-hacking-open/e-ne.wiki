@@ -31,4 +31,4 @@
 
 ### 改定後
 
-[こちらを参照](/redoc-static.html)
+[こちらを参照](https://raw.githubusercontent.com/wiki/slc-hacking-open/e-ne/develop/redoc-static.html)
