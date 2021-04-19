@@ -1,7 +1,3 @@
-## 頭の整理で作った概念モデル
-
-![概念モデル](https://raw.githubusercontent.com/wiki/slc-hacking-open/e-ne/images/conceptual-model.png)
-
 ## 前提知識となる参考サイト
 
 - [REST 入門 基礎知識](https://qiita.com/TakahiRoyte/items/949f4e88caecb02119aa)
