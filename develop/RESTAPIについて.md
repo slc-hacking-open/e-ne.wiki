@@ -1,6 +1,6 @@
 ## 頭の整理で作った概念モデル
 
-[概念モデル](https://raw.githubusercontent.com/wiki/slc-hacking-open/e-ne/images/conceptual-model.png)
+![概念モデル](https://raw.githubusercontent.com/wiki/slc-hacking-open/e-ne/images/conceptual-model.png)
 
 ## 前提知識となる参考サイト
 
