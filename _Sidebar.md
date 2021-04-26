@@ -18,4 +18,3 @@
 * [カンバン（trello）](https://trello.com/b/yFqoSOpO/e%E3%81%AD%E3%82%AB%E3%83%BC%E3%83%89%EF%BC%81)
 * [CI（circleci）](https://app.circleci.com/pipelines/github/slc-hacking-open)
 * [AWSコンソール](https://712785604663.signin.aws.amazon.com/console)
-* [プロトタイプ設計資料](https://docs.google.com/spreadsheets/d/1IJWdD9OfhDm9inCMWzNMgZn-OsZMFZxKRscosOTb1e0/edit#gid=17399620)
