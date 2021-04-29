@@ -14,6 +14,7 @@
 * [超ざっくりした前提知識](https://github.com/slc-hacking-open/e-ne/wiki/%E8%B6%85%E3%81%96%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%97%E3%81%9F%E5%89%8D%E6%8F%90%E7%9F%A5%E8%AD%98)
 * [吉越メモ](https://github.com/slc-hacking-open/e-ne/wiki/%E5%90%89%E8%B6%8A)
 ## その他関連リンク
+* [API定義書(ReDoc)](https://slc-hacking-open.github.io/e-ne/specs/)
 * [いいねカードスケジュール](https://docs.google.com/spreadsheets/d/1jq8TKDhYVKlGp8AQEqubXMrTeDbwh8cZdRB80gWAG4A/edit#gid=314545448)
 * [カンバン（trello）](https://trello.com/b/yFqoSOpO/e%E3%81%AD%E3%82%AB%E3%83%BC%E3%83%89%EF%BC%81)
 * [CI（circleci）](https://app.circleci.com/pipelines/github/slc-hacking-open)
