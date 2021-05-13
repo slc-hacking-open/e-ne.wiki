@@ -54,7 +54,7 @@ AWS Resourceタブを開き、インポートしたいlambdaを選択して、�
 # デプロイ
 
 cloud9で編集したソースを保存し、AWS ResourceタブのLocal Functionsから  
-デプロイしたいlambda（lambdaアイコンがついているほう）を選択して上矢印ボタンをクリックする。  
+デプロイしたいlambdaを選択して上矢印ボタンをクリックする。  
 <img width="1198" alt="スクリーンショット 2021-05-13 10 42 55" src="https://user-images.githubusercontent.com/57618111/118065503-0e59b500-b3d8-11eb-871e-7f9c642fd58f.png">
 
 
