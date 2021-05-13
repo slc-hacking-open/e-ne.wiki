@@ -7,6 +7,7 @@
 ## アーキテクト
 * [認証について](https://github.com/slc-hacking-open/e-ne/wiki/%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [RESTAPIについて](https://github.com/slc-hacking-open/e-ne/wiki/RESTAPI%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+* [AWS構成図](https://github.com/slc-hacking-open/e-ne/wiki/AWS%E6%A7%8B%E6%88%90%E5%9B%B3)
 ## 機能概要
 * [ひな形（コイン機能の例）](https://github.com/slc-hacking-open/e-ne/wiki/%E3%82%B3%E3%82%A4%E3%83%B3%E6%A9%9F%E8%83%BD(%E3%81%B2%E3%81%AA%E5%BD%A2))
 * [送受信カード一覧](https://github.com/slc-hacking-open/e-ne/wiki/%E9%80%81%E5%8F%97%E4%BF%A1%E3%82%AB%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7)
