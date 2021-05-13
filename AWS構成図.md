@@ -1,1 +1,1 @@
-[googleドライブリンク](https://drive.google.com/file/d/1NitlpT4BgAVPqNmpkCFK4J38u0n71D_A/view?usp=sharing)
+[googleドライブの資料参照](https://drive.google.com/file/d/1NitlpT4BgAVPqNmpkCFK4J38u0n71D_A/view?usp=sharing)
