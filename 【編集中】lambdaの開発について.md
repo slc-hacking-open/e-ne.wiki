@@ -92,6 +92,16 @@ cloudwatchというサービスから確認できる。
 <img width="1196" alt="スクリーンショット 2021-05-10 18 03 11" src="https://user-images.githubusercontent.com/57618111/117634648-19cf9500-b1ba-11eb-8b6a-3764f29cebb6.png">
 
 # Gitへのコミット
+※良い方法がないか模索中です・・・  
+修正した「lambda_function.py」の中身をコピーする
+<img width="1198" alt="スクリーンショット 2021-05-13 11 16 52" src="https://user-images.githubusercontent.com/57618111/118068282-110ad900-b3dd-11eb-8727-7fea159763da.png">
+
+Gitからcloneしてきたフォルダの階層にある「lambda_function.py」を開き、ペーストする
+<img width="1198" alt="スクリーンショット 2021-05-13 11 21 55" src="https://user-images.githubusercontent.com/57618111/118068535-7c54ab00-b3dd-11eb-9d2c-cc6afa0f0e2e.png">
+
+Source Controlタブで変更したファイルの差分を確認し、コミット、プッシュ
+<img width="1198" alt="スクリーンショット 2021-05-13 11 23 26" src="https://user-images.githubusercontent.com/57618111/118068734-d8b7ca80-b3dd-11eb-9140-3f0579ca3b5d.png">
+
 
 
 
