@@ -4,6 +4,7 @@
 * [RDSの設定](https://github.com/slc-hacking-open/e-ne/wiki/RDS%E3%81%AE%E8%A8%AD%E5%AE%9A)
 * [開発の進め方](https://github.com/slc-hacking-open/e-ne/wiki/%E9%96%8B%E7%99%BA%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9)
 * [コミットコメント　プレフィックス](https://github.com/slc-hacking-open/e-ne/wiki/%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%80%80%E3%83%97%E3%83%AC%E3%83%95%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B9)
+* [lambdaの開発について](https://github.com/slc-hacking-open/e-ne/wiki/lambda%E3%81%AE%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 ## アーキテクト
 * [認証について](https://github.com/slc-hacking-open/e-ne/wiki/%E8%AA%8D%E8%A8%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [RESTAPIについて](https://github.com/slc-hacking-open/e-ne/wiki/RESTAPI%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
