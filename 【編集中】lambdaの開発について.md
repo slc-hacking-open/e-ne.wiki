@@ -24,37 +24,56 @@ cloud9を検索
 新規作成
 <img width="1133" alt="スクリーンショット 2021-05-10 13 34 20" src="https://user-images.githubusercontent.com/57618111/117606531-05c56c80-b195-11eb-8bdb-4e47f3355e45.png">
 
-名前を適当に入力して次へ
+名前を入力して次へ
 <img width="1164" alt="スクリーンショット 2021-05-10 13 40 01" src="https://user-images.githubusercontent.com/57618111/117606636-445b2700-b195-11eb-9fa0-449743bcbcbc.png">
 
-step2はデフォルトの設定で次へ、step3で内容確認して環境を作成
+step2はデフォルトの設定で次へ、step3で内容確認して環境を作成  
+作成に少し時間がかかります。
 <img width="1111" alt="スクリーンショット 2021-05-10 13 41 51" src="https://user-images.githubusercontent.com/57618111/117606766-8a17ef80-b195-11eb-882d-96866e0ce365.png">
 
+## AWS Toolkit無効化
+右上の歯車マーク → AWS SETTINGS → AWS Toolkit をオフ
+<img width="1437" alt="スクリーンショット 2021-05-13 10 29 47" src="https://user-images.githubusercontent.com/57618111/118064706-7effd200-b3d6-11eb-92be-ebb10e28526a.png">
+
+## Gitとの連携
 リポジトリをクローン（e-ne_lambdaリポジトリのURLを入力　https://github.com/slc-hacking-open/e-ne_lambda.git）
 <img width="1195" alt="スクリーンショット 2021-05-10 13 44 25" src="https://user-images.githubusercontent.com/57618111/117606934-e67b0f00-b195-11eb-8cae-417d9d853426.png">
 
 隠れてしまっていますが、黒四角に白い横線が入っているアイコンをクリックすると、gitの各操作ができます
 <img width="1271" alt="スクリーンショット 2021-05-10 14 31 13" src="https://user-images.githubusercontent.com/57618111/117610379-98b5d500-b19c-11eb-9a5a-901545dafbb5.png">
 
-AWSタブのlambdaから、編集したいlambdaを選択して右クリック→Import
-<img width="1271" alt="スクリーンショット 2021-05-10 14 35 01" src="https://user-images.githubusercontent.com/57618111/117610834-5b9e1280-b19d-11eb-9694-437943082543.png">
+## lambdaのインポート
+AWS Resourceタブを開き、インポートしたいlambdaを選択して、下矢印ボタンをクリック  
+<img width="1198" alt="スクリーンショット 2021-05-13 10 36 27" src="https://user-images.githubusercontent.com/57618111/118065037-385ea780-b3d7-11eb-992b-eacdd0f73724.png">
 
-Select a different folder を選択し、lambdaと同名のフォルダを選択
-（上書きされちゃうけど良い？みたいなことを聞かれますが、そのまま上書きします）
-<img width="1271" alt="スクリーンショット 2021-05-10 14 41 47" src="https://user-images.githubusercontent.com/57618111/117611173-fa2a7380-b19d-11eb-8b2b-0a7894a3b270.png">
-
-色々ファイルがありますが、修正するのは「lambda_function.py」のみです。
-<img width="1328" alt="スクリーンショット 2021-05-10 15 11 31" src="https://user-images.githubusercontent.com/57618111/117614602-81c6b100-b1a3-11eb-92f9-4b1d3237214f.png">
+左側のEnvironmentタブにインポートされたフォルダが表示されます。  
+色々ファイルがありますが、修正するのは「lambda_function.py」のみです。  
+<img width="1198" alt="スクリーンショット 2021-05-13 10 39 58" src="https://user-images.githubusercontent.com/57618111/118065262-aa36f100-b3d7-11eb-88af-b7bb8eb995e6.png">
 
 
 # デプロイ
 
+cloud9で編集したソースを保存し、AWS ResourceタブのLocal Functionsから  
+デプロイしたいlambda（lambdaアイコンがついているほう）を選択して上矢印ボタンをクリックする。  
+<img width="1198" alt="スクリーンショット 2021-05-13 10 42 55" src="https://user-images.githubusercontent.com/57618111/118065503-0e59b500-b3d8-11eb-871e-7f9c642fd58f.png">
+
 
 # テスト方法
 
-## cloud9上でのテスト
+## cloud9上でのテスト　※RDSへ接続する場合はおそらく不可
+
+AWS ResourceタブのLocal Functionsから  
+デプロイしたいlambda（lambdaアイコンがついているほう）を選択して実行マークをクリック  
+ペイロードを入力する画面が表示されるため、入力
+<img width="1198" alt="スクリーンショット 2021-05-13 10 52 13" src="https://user-images.githubusercontent.com/57618111/118066334-81aff680-b3d9-11eb-87b5-7d443c01982a.png">
+
+「Run」をクリックすると実行し、実行結果が表示される。
+lambdaデプロイ前でも実行可能です。
+<img width="1198" alt="スクリーンショット 2021-05-13 10 56 07" src="https://user-images.githubusercontent.com/57618111/118066565-e10e0680-b3d9-11eb-85f1-7a9f3371b6cd.png">
+
 
 ## Lambda画面でのテスト
+lambdaデプロイ後に実行可能です。
 テストしたいlambdaでテストタブを開き、テストイベントを設定、テストボタンを押すと実行できる。
 <img width="1193" alt="スクリーンショット 2021-05-10 17 56 54" src="https://user-images.githubusercontent.com/57618111/117633798-55b62a80-b1b9-11eb-8d1a-f2321097384b.png">
 
@@ -62,6 +81,7 @@ Select a different folder を選択し、lambdaと同名のフォルダを選択
 <img width="1197" alt="スクリーンショット 2021-05-10 17 59 07" src="https://user-images.githubusercontent.com/57618111/117634274-afb6f000-b1b9-11eb-9d5c-350f8a9611a9.png">
 
 ## APIGateway経由のテスト
+lambdaデプロイ後に実行可能です。  
 テストしたいlambdaのAPIGatewayを開き、テストをクリック。
 次画面でメソッドやパスパラメータ、リクエスト本文などを入力し、テストを押下して実行
 <img width="1196" alt="スクリーンショット 2021-05-10 18 05 48" src="https://user-images.githubusercontent.com/57618111/117635181-8a76b180-b1ba-11eb-8fdd-fbb9c19790c6.png">
@@ -70,6 +90,8 @@ Select a different folder を選択し、lambdaと同名のフォルダを選択
 ## lambda実行ログの確認
 cloudwatchというサービスから確認できる。
 <img width="1196" alt="スクリーンショット 2021-05-10 18 03 11" src="https://user-images.githubusercontent.com/57618111/117634648-19cf9500-b1ba-11eb-8b6a-3764f29cebb6.png">
+
+# Gitへのコミット
 
 
 
