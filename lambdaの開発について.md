@@ -77,6 +77,29 @@ lambdaデプロイ後に実行可能です。
 テストしたいlambdaでテストタブを開き、テストイベントを設定、テストボタンを押すと実行できる。
 <img width="1193" alt="スクリーンショット 2021-05-10 17 56 54" src="https://user-images.githubusercontent.com/57618111/117633798-55b62a80-b1b9-11eb-8d1a-f2321097384b.png">
 
+〜テストイベントのサンプル〜
+```
+{
+  "httpMethod": "PUT",
+  "queryStringParameters": {
+    "userid": "111111"
+  },
+  "pathParameters": {
+    "cardid": "4"
+  },
+  "body": {
+    "data": {
+      "userid": "111111",
+      "sender": "555555",
+      "reciever": "666666",
+      "contents": "",
+      "id": "1",
+      "empathyuser": "111111"
+    }
+  }
+}
+```
+
 実行結果が表示される。
 <img width="1197" alt="スクリーンショット 2021-05-10 17 59 07" src="https://user-images.githubusercontent.com/57618111/117634274-afb6f000-b1b9-11eb-9d5c-350f8a9611a9.png">
 
