@@ -12,6 +12,7 @@
 ## 機能概要
 * [ひな形（コイン機能の例）](https://github.com/slc-hacking-open/e-ne/wiki/%E3%82%B3%E3%82%A4%E3%83%B3%E6%A9%9F%E8%83%BD(%E3%81%B2%E3%81%AA%E5%BD%A2))
 * [送受信カード一覧](https://github.com/slc-hacking-open/e-ne/wiki/%E9%80%81%E5%8F%97%E4%BF%A1%E3%82%AB%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7)
+* [いいね共有表示機能](https://github.com/slc-hacking-open/e-ne/wiki/%E3%81%84%E3%81%84%E3%81%AD%E5%85%B1%E6%9C%89%E8%A1%A8%E7%A4%BA%E6%A9%9F%E8%83%BD)
 ## ナレッジ
 * [超ざっくりした前提知識](https://github.com/slc-hacking-open/e-ne/wiki/%E8%B6%85%E3%81%96%E3%81%A3%E3%81%8F%E3%82%8A%E3%81%97%E3%81%9F%E5%89%8D%E6%8F%90%E7%9F%A5%E8%AD%98)
 * [吉越メモ](https://github.com/slc-hacking-open/e-ne/wiki/%E5%90%89%E8%B6%8A)
