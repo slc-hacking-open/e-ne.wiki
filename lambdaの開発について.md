@@ -50,6 +50,19 @@ AWS Resourceタブを開き、インポートしたいlambdaを選択して、�
 色々ファイルがありますが、修正するのは「lambda_function.py」のみです。  
 <img width="1198" alt="スクリーンショット 2021-05-13 10 39 58" src="https://user-images.githubusercontent.com/57618111/118065262-aa36f100-b3d7-11eb-88af-b7bb8eb995e6.png">
 
+## ライブラリのインストール
+下側のコンソールでコマンドが入力できる。  
+pythonのパッケージ管理ツール「pip」を使用してインストールする。  
+lambdaパッケージの階層に移動。
+<img width="1440" alt="スクリーンショット 2021-06-10 14 50 14" src="https://user-images.githubusercontent.com/57618111/121472244-e3c14300-c9fb-11eb-9fbb-3b5e5a3c6e67.png">
+
+pip installを実行する。  
+（下記はDB接続用のライブラリインストールの例。  
+ pip install {インストールしたいライブラリ名}(=={バージョン}） --target .　
+<img width="1440" alt="スクリーンショット 2021-06-10 14 58 48" src="https://user-images.githubusercontent.com/57618111/121473004-fa1bce80-c9fc-11eb-8cb1-fa31ffe32db9.png">
+
+インストール完了。
+<img width="1434" alt="スクリーンショット 2021-06-10 15 04 11" src="https://user-images.githubusercontent.com/57618111/121473161-32231180-c9fd-11eb-95de-425deee6ee7a.png">
 
 # デプロイ
 
