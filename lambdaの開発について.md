@@ -125,6 +125,9 @@ lambdaデプロイ後に実行可能です。
 実行結果が表示される。
 <img width="1197" alt="スクリーンショット 2021-05-10 17 59 07" src="https://user-images.githubusercontent.com/57618111/117634274-afb6f000-b1b9-11eb-9d5c-350f8a9611a9.png">
 
+※lambda画面でテストした際に以下のエラーとなった場合は、APIGateway経由でテストをするとうまくいったりする。
+<img width="1439" alt="スクリーンショット 2021-06-14 18 51 36" src="https://user-images.githubusercontent.com/57618111/121873989-e8f6f880-cd41-11eb-8cb5-ba67ac5025ab.png">
+
 ## APIGateway経由のテスト
 lambdaデプロイ後に実行可能です。  
 テストしたいlambdaのAPIGatewayを開き、テストをクリック。
