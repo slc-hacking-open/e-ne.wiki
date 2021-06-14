@@ -64,6 +64,12 @@ pip installを実行する。
 インストール完了。
 <img width="1434" alt="スクリーンショット 2021-06-10 15 04 11" src="https://user-images.githubusercontent.com/57618111/121473161-32231180-c9fd-11eb-95de-425deee6ee7a.png">
 
+# デプロイ
+
+cloud9で編集したソースを保存し、AWS ResourceタブのLocal Functionsから  
+デプロイしたいlambdaを選択して上矢印ボタンをクリックする。  
+<img width="1198" alt="スクリーンショット 2021-05-13 10 42 55" src="https://user-images.githubusercontent.com/57618111/118065503-0e59b500-b3d8-11eb-871e-7f9c642fd58f.png">
+
 ## 環境変数の設定
 
 DB接続先やID、パスワードなどは、環境変数に設定している。  
@@ -72,12 +78,6 @@ AWSのlambdaのページを開き、設定⇨環境変数
 
 DB接続を追加する場合は、以下のような内容を入力（他のlambdaからコピー）して保存
 <img width="1440" alt="スクリーンショット 2021-06-14 18 24 40" src="https://user-images.githubusercontent.com/57618111/121870271-d8448380-cd3d-11eb-9b78-29ad8d5eb9fe.png">
-
-# デプロイ
-
-cloud9で編集したソースを保存し、AWS ResourceタブのLocal Functionsから  
-デプロイしたいlambdaを選択して上矢印ボタンをクリックする。  
-<img width="1198" alt="スクリーンショット 2021-05-13 10 42 55" src="https://user-images.githubusercontent.com/57618111/118065503-0e59b500-b3d8-11eb-871e-7f9c642fd58f.png">
 
 
 # テスト方法
